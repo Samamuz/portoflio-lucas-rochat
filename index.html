@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucas Rochat — Graphiste & Photographe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#000000',
+              surface: '#0A0A0A',
+              accent: '#C8A97E',
+              'accent-soft': 'rgba(200,169,126,0.3)',
+              text: '#FFFFFF',
+              'text-secondary': 'rgba(255,255,255,0.5)',
+              'text-muted': 'rgba(255,255,255,0.4)',
+              border: 'rgba(255,255,255,0.06)',
+              'border-hover': 'rgba(255,255,255,0.12)',
+            },
+            fontFamily: {
+              sans: ['SF Pro Display', '-apple-system', 'Helvetica Neue', 'sans-serif'],
+            },
+            transitionTimingFunction: {
+              'spring': 'cubic-bezier(0.16, 1, 0.3, 1)',
+              'smooth': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+            },
+            animation: {
+              'float': 'float 2s ease-in-out infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(8px)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #000000;
+        color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      /* Hide scrollbar for clean look in some browsers if needed, but standard is fine */
+      ::selection {
+        background: #C8A97E;
+        color: #000;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
